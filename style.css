@@ -1,0 +1,152 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    font-family:Arial,sans-serif;
+}
+
+header{
+    text-align:center;
+    padding:60px 20px;
+}
+
+header img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid white;
+    margin-bottom:20px;
+}
+
+header h1{
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:20px;
+    color:#cbd5e1;
+}
+nav{
+    margin-top:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+section{
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h2{
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #00d4ff;
+}
+
+#about p{
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 18px;
+    color: #ddd;
+}
+.skills-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.skill-box{
+    background: #1f2937;
+    color: white;
+    padding: 20px 40px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.skill-box:hover{
+    background: #00d4ff;
+    color: black;
+    transform: translateY(-5px);
+}
+.project-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    margin-top:30px;
+}
+
+.project-card{
+    width:300px;
+    background:#1f2937;
+    color:white;
+    padding:20px;
+    border-radius:12px;
+    transition:0.3s;
+    text-align:center;
+}
+
+.project-card h3{
+    color:#00d4ff;
+    margin-bottom:10px;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #00d4ff;
+}
+#contact{
+    text-align:center;
+    padding:60px 20px;
+}
+
+#contact h2{
+    color:#4dd0e1;
+    margin-bottom:20px;
+}
+
+#contact p{
+    color:white;
+    margin:10px 0;
+}
+
+#contact a{
+    color:#4dd0e1;
+    text-decoration:none;
+    font-weight:bold;
+    margin:0 10px;
+}
+
+#contact a:hover{
+    color:white;
+}
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    background:#1c1c2e;
+    color:white;
+    font-size:15px;
+}
